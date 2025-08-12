@@ -1,0 +1,30 @@
+{% extends 'base.html' %}
+{% block content %}
+<form method="POST">
+    <label>Título:</label><input type="text" name="titulo" required><br>
+    <label>Fecha:</label><input type="date" name="fecha" required><br>
+    <label>Hora Inicio:</label><input type="time" name="hora_inicio"><br>
+    <label>Hora Fin:</label><input type="time" name="hora_fin"><br>
+    <label>Prioridad:</label>
+    <select name="prioridad">
+        <option>Alta</option>
+        <option>Media</option>
+        <option>Baja</option>
+    </select><br>
+    <label>Estado:</label>
+    <select name="estado">
+        <option>Pendiente</option>
+        <option>En Progreso</option>
+        <option>Completada</option>
+        <option>Cancelada</option>
+    </select><br>
+    <label>Categoría:</label><input type="text" name="categoria"><br>
+    <label>Subtareas:</label><textarea name="subtareas"></textarea><br>
+    <label>Tiempo Estimado:</label><input type="text" name="tiempo_estimado"><br>
+    <label>Tiempo Real:</label><input type="text" name="tiempo_real"><br>
+    <label>Notas:</label><textarea name="notas"></textarea><br>
+    <label>Adjuntos:</label><input type="text" name="adjuntos"><br>
+    <label>Dependencias:</label><input type="text" name="dependencias"><br>
+    <button type="submit">Guardar</button>
+</form>
+{% endblock %}

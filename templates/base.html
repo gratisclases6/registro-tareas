@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Registro de Tareas</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <h1>Registro de Tareas</h1>
+    <a href="{{ url_for('add_task') }}">Agregar Tarea</a>
+    <hr>
+    {% block content %}{% endblock %}
+</body>
+</html>
